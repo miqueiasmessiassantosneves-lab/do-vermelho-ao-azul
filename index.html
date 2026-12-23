@@ -1,297 +1,263 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-  <meta name="p:domain_verify" content="8380cd43c4c5901251ca13238751c1d6"/>
+<meta name="p:domain_verify" content="8380cd43c4c5901251ca13238751c1d6"/>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Do Vermelho ao Azul: guia prático com 76 páginas para sair do aperto</title>
-<meta name="description" content="Ebook em PDF com 76 páginas, 15 capítulos e plano de 30 dias para organizar o dinheiro, negociar dívidas e montar uma reserva. R$ 27 com garantia de 7 dias.">
-<meta name="theme-color" content="#0F2B46">
-<meta property="og:title" content="Do Vermelho ao Azul: guia prático com 76 páginas para sair do aperto">
-<meta property="og:description" content="Plano de 30 dias, 9 fichas e 15 capítulos para organizar o dinheiro e negociar dívidas. Garantia de 7 dias.">
+<title>Como organizar e negociar suas dívidas, passo a passo | Do Vermelho ao Azul</title>
+<meta name="description" content="Passo a passo para olhar seus números, organizar o orçamento e negociar dívidas com segurança. Guia prático em PDF com 76 páginas e fichas para imprimir.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Como organizar e negociar suas dívidas, passo a passo">
+<meta property="og:description" content="Guia prático em PDF com exercícios, fichas e frases prontas para negociar.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://do-vermelho-ao-azul.vercel.app/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
---teal:#0F2B46; --teal-2:#173A5C; --cream:#F7F1E3; --sand:#EFE6D2; --amber:#F4C26B; --amber-d:#8A5A00; --amber-btn:#F4C26B;
---ink:#1B2A3A; --muted:#44566A; --mist:#D6E2EE;
+  --navy:#12294A; --navy2:#0E1F38; --gold:#E8B24E; --gold-d:#8A5A00;
+  --cream:#FBF8F1; --ink:#1E293B; --muted:#5B6678; --line:#E5DFD0;
+  --blue-l:#E6EEF8; --green:#1F7A4D; --red:#B4443A;
+  --bg:var(--cream); --card:#fff;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0E1726; --card:#15213A; --ink:#E7ECF4; --muted:#A5B1C4; --line:#26354F; --blue-l:#1A2B49; --cream:#0E1726; --gold-d:#E8B24E; }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
-h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-0.015em;line-height:1.12;margin:0;text-wrap:balance}
-p{margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.2;margin:0}
+h2{font-size:clamp(24px,4.4vw,32px);color:var(--navy);margin:0 0 14px}
+@media (prefers-color-scheme: dark){h2{color:#F3F6FB}}
+p{margin:0 0 14px}
 a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--amber-d)}
-.dark .eyebrow{color:var(--amber)}
-section{padding:80px 0}
-.dark{background:var(--teal);color:var(--cream)}
-.sand{background:var(--sand)}
-.btn{display:inline-block;background:var(--amber);color:#1B2A3A;font-weight:600;font-size:18px;padding:18px 32px;border-radius:999px;text-decoration:none;min-height:56px;transition:transform .15s ease,background .15s ease}
-.btn:hover{background:#F8D28F;transform:translateY(-1px)}
-.btn:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px #8A5A00}
-.note{font-size:14px;color:var(--mist)}
-.hero{padding:72px 0 88px}
-.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(38px,6vw,64px);margin:16px 0 20px}
-.hero p.lead{font-size:20px;color:var(--mist);max-width:540px}
-.hero .cta{margin-top:32px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-.book{display:flex;justify-content:center}
-.book svg{width:100%;max-width:320px;height:auto;filter:drop-shadow(0 24px 32px rgba(0,0,0,.35))}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.pain h2{font-size:clamp(30px,4.5vw,44px);margin:12px 0 18px}
-.pain p{color:var(--muted)}
-.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
-.checks li{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 1px 0 rgba(15,43,70,.08)}
-.checks li::before{content:"";flex:0 0 10px;height:10px;border-radius:50%;background:var(--amber-d);margin-top:9px}
-.shift{text-align:center}
-.shift h2{font-size:clamp(30px,4.8vw,48px);max-width:760px;margin:12px auto 20px}
-.shift p{max-width:640px;margin:0 auto;color:var(--mist);font-size:19px}
-.head{max-width:680px;margin-bottom:40px}
-.head h2{font-size:clamp(30px,4.5vw,44px);margin-top:12px}
-.head p{color:var(--muted);margin-top:14px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:#fff;border-radius:18px;padding:22px;box-shadow:0 1px 0 rgba(15,43,70,.08)}
-.partlabel{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--amber-d);margin:36px 0 14px}
-.card .n{font-family:'Fraunces',serif;font-size:34px;color:var(--amber-d);font-weight:600;line-height:1}
-.card h3{font-size:20px;margin:12px 0 8px}
-.card p{color:var(--muted);font-size:16px}
-.weeks{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.week{border:1px solid rgba(247,241,227,.28);border-radius:18px;padding:26px}
-.week .w{font-size:13px;font-weight:600;letter-spacing:.2em;color:var(--amber)}
-.week h3{font-size:26px;margin:10px 0 10px}
-.week p{color:var(--mist);font-size:16px}
-.head.light p{color:var(--mist)}
-.who ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
-.who li{display:flex;gap:12px}
-.who li::before{flex:0 0 22px;font-weight:600}
-.yes li::before{content:"✓";color:#1F6B4A}
-.no li::before{content:"–";color:var(--amber-d)}
-.who h3{font-size:26px}
-.offer{text-align:center}
-.box{max-width:620px;margin:0 auto;background:var(--cream);color:var(--ink);border-radius:24px;padding:44px 32px}
-.box h2{font-size:clamp(28px,4vw,38px);margin:10px 0 18px}
-.box ul{list-style:none;margin:0 auto 24px;padding:0;text-align:left;display:inline-flex;flex-direction:column;gap:10px}
-.box li{display:flex;gap:12px}
-.box li::before{content:"✓";color:#1F6B4A;font-weight:600}
-.price{font-family:'Fraunces',serif;font-size:48px;font-weight:600;color:var(--teal);margin:4px 0 20px}
-.guar{margin-top:18px;font-size:15px;color:var(--muted)}
-.faq{max-width:760px}
-details{border-bottom:1px solid rgba(15,43,70,.18);padding:20px 0}
-summary{cursor:pointer;font-weight:600;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:44px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:26px;color:var(--amber-d);line-height:1}
-details[open] summary::after{content:"–"}
-details p{margin-top:12px;color:var(--muted)}
-footer{background:var(--teal);color:var(--mist);padding:48px 0;font-size:14px;text-align:center}
-footer .brand{font-weight:600;letter-spacing:.26em;font-size:15px;color:var(--cream);margin-bottom:12px}
-footer p{max-width:640px;margin:0 auto}
-@media (max-width:860px){
-section{padding:56px 0}
-.hero .grid,.two,.cards,.weeks{grid-template-columns:1fr}
-.hero .grid{gap:40px}
-.book{order:-1}
-.book svg{max-width:130px}
-.hero{padding:28px 0 56px}
-.btn{width:100%;text-align:center}
-}
-.weeks.four{grid-template-columns:repeat(4,1fr)}
-@media (max-width:860px){.weeks.four{grid-template-columns:1fr}}
-.hero .proof{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:4px;font-size:14px;color:var(--mist)}
-.hero .proof span::before{content:"✓ ";color:var(--amber)}
-.seal{margin:22px auto 0;max-width:420px;border:1.5px solid #1F6B4A;border-radius:14px;padding:14px 18px;background:#EAF4EE;color:var(--ink);text-align:left}
-.seal strong{display:block;color:#1F6B4A;font-size:16px}
-.seal span{font-size:15px;color:var(--muted)}
-.secure{margin-top:12px;font-size:13px;color:var(--muted)}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--teal);border-top:1px solid rgba(247,241,227,.22);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .25s ease}
-.sticky.show{transform:none}
-.sticky strong{display:block;font-family:'Fraunces',Georgia,serif;font-size:24px;color:var(--cream);line-height:1.1}
-.sticky span{font-size:13px;color:var(--mist)}
-.sticky .btn{width:auto;flex:0 0 auto;min-height:48px;padding:12px 22px;font-size:16px}
-@media (max-width:860px){.sticky{display:flex}footer{padding-bottom:96px}}
-@media (prefers-reduced-motion:reduce){.sticky{transition:none}html{scroll-behavior:auto}}
+.hero{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:44px 0 56px}
+.eyebrow{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:14px}
+.hero h1{font-size:clamp(30px,6.4vw,46px);font-weight:700;margin-bottom:16px}
+.hero p.lead{font-size:clamp(17px,2.6vw,19px);color:#D3DEEE;max-width:34em}
+.bars{display:flex;align-items:flex-end;gap:7px;height:72px;margin:6px 0 24px}
+.bars span{width:22px;border-radius:5px}
+.btn{display:inline-block;background:var(--gold);color:#1B1300;font-weight:700;text-decoration:none;padding:16px 26px;border-radius:12px;font-size:17px;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.04)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn.dark{background:var(--navy);color:#fff}
+.note{font-size:14px;color:#B9C7DC;margin-top:12px}
+section{padding:46px 0}
+section + section{border-top:1px solid var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:18px 0}
+.steps li{counter-increment:s;position:relative;padding:0 0 18px 52px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:grid;place-items:center;font-size:16px}
+@media (prefers-color-scheme: dark){.steps li::before{background:var(--gold);color:#1B1300}}
+.steps b{display:block;color:var(--navy);margin-bottom:2px}
+@media (prefers-color-scheme: dark){.steps b{color:#F3F6FB}}
+table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:15.5px}
+th{background:var(--navy);color:#fff;text-align:left;padding:9px 12px;font-weight:600}
+td{padding:9px 12px;border-bottom:1px solid var(--line)}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700}
+tr.neg td:last-child{color:var(--red);font-weight:700}
+.small{font-size:14.5px;color:var(--muted)}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:640px){.grid.two{grid-template-columns:1fr 1fr}}
+.part{border-left:4px solid var(--gold);padding:4px 0 4px 14px}
+.part b{display:block;color:var(--navy)}
+@media (prefers-color-scheme: dark){.part b{color:#F3F6FB}}
+.part span{font-size:15.5px;color:var(--muted)}
+.yes li,.no li{margin-bottom:8px}
+.yes,.no{padding-left:20px}
+.price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:6px 0 4px}
+.price strong{font-family:Lora,Georgia,serif;font-size:46px;color:var(--navy)}
+@media (prefers-color-scheme: dark){.price strong{color:#fff}}
+.cta-box{background:var(--blue-l);border-radius:18px;padding:30px 24px;text-align:center}
+.notice{background:#FFF4DA;border:1px solid #F0D79A;color:#4D3600;border-radius:12px;padding:14px 16px;font-size:15px}
+@media (prefers-color-scheme: dark){.notice{background:#2B2410;border-color:#5C4A1A;color:#F3DFA8}}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px;background:var(--card)}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:var(--navy2);color:#B9C7DC;padding:34px 0 44px;font-size:14.5px}
+footer a{color:#E2EAF6}
+.cover{display:block;margin:0 auto 6px;width:100%;max-width:300px;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--navy);padding:10px 16px;display:none;z-index:20;box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+.sticky .btn{display:block;text-align:center;padding:13px}
+@media (max-width:700px){.sticky{display:block} body{padding-bottom:70px}}
 </style>
+<!-- Meta Pixel (mantido da página anterior) -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','1470149008665781');
-fbq('track','PageView');
-document.addEventListener('DOMContentLoaded',function(){
-document.querySelectorAll('.cta-link').forEach(function(a){
-a.addEventListener('click',function(){fbq("trackCustom","CliqueCTA");});
-});
-});
+fbq('init','1470149008665781');fbq('track','PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1470149008665781&ev=PageView&noscript=1"/></noscript>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1470149008665781&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
-<header class="hero dark">
-<div class="wrap grid">
-<div>
-<div class="eyebrow">Guia prático com 76 páginas para sair do aperto</div>
-<h1>Saia do vermelho e organize seu dinheiro, passo a passo</h1>
-<p class="lead">Um método simples para olhar os números sem medo, montar um orçamento que cabe na vida real, negociar suas dívidas e construir uma reserva para não voltar ao vermelho.</p>
-<div class="cta">
-<a class="btn cta-link" href="#comprar">Quero meu exemplar · R$ 27</a>
-<div class="proof"><span>Garantia de 7 dias</span><span>Acesso imediato</span><span>Pagamento único</span></div>
-<span class="note">Ebook digital em PDF · 76 páginas · funciona no celular, tablet e computador</span>
-</div>
-</div>
-<div class="book"><svg viewBox="0 0 300 450" role="img" aria-label="Capa do ebook Do Vermelho ao Azul, da Biblioteca Digital">
-<rect width="300" height="450" rx="8" fill="#0F2B46"/>
-<rect width="10" height="450" fill="#0A2036"/>
-<text x="28" y="34" font-family="Inter,sans-serif" font-size="8" font-weight="600" letter-spacing="2" fill="#F4C26B">GUIA PRÁTICO</text>
-<rect x="34" y="220" width="26" height="40" rx="3" fill="#e0605a"/><rect x="68" y="190" width="26" height="70" rx="3" fill="#cc6c70"/><rect x="102" y="160" width="26" height="100" rx="3" fill="#b97887"/><rect x="136" y="130" width="26" height="130" rx="3" fill="#a5849d"/><rect x="170" y="100" width="26" height="160" rx="3" fill="#9191b3"/><rect x="204" y="70" width="26" height="190" rx="3" fill="#7e9dca"/><rect x="238" y="40" width="26" height="220" rx="3" fill="#6aa9e0"/>
-<rect x="28" y="266" width="250" height="2" fill="#F4C26B"/>
-<text x="28" y="332" font-family="Fraunces,Georgia,serif" font-size="38" font-weight="600" fill="#F7F1E3">Do Vermelho</text>
-<text x="28" y="374" font-family="Fraunces,Georgia,serif" font-size="38" font-weight="600" fill="#F7F1E3">ao Azul</text>
-<text x="28" y="420" font-family="Inter,sans-serif" font-size="8" font-weight="600" letter-spacing="2.5" fill="#F7F1E3">BIBLIOTECA DIGITAL</text>
-</svg></div>
-</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Guia prático em PDF · Plano de 30 dias</div>
+    <div class="bars" aria-hidden="true">
+      <span style="height:18px;background:#E0675C"></span><span style="height:26px;background:#CD6E74"></span>
+      <span style="height:36px;background:#B87989"></span><span style="height:46px;background:#9E88A3"></span>
+      <span style="height:56px;background:#8497BE"></span><span style="height:64px;background:#6FA6DA"></span>
+      <span style="height:72px;background:#5BB0EE"></span>
+    </div>
+    <h1>Como organizar e negociar suas dívidas, passo a passo</h1>
+    <p class="lead">Dívida não é falta de caráter. Quase sempre é renda apertada, imprevisto e falta de um método simples. Este guia mostra, em ordem, como olhar os números, organizar o mês e negociar com segurança.</p>
+    <p style="margin-top:22px"><a class="btn" href="#oferta" data-cta>Quero o guia completo</a></p>
+    <p class="note">PDF digital · 76 páginas · acesso imediato após o pagamento</p>
+  </div>
 </header>
-<section class="pain">
-<div class="wrap two">
-<div>
-<div class="eyebrow">Você se reconhece?</div>
-<h2>O dinheiro some antes do fim do mês, e você já nem sabe por onde começar</h2>
-<p>Dívida não é sinal de fraqueza. Na maioria das vezes, é renda apertada, imprevistos e crédito fácil, somados à falta de um método simples que ninguém ensina.</p>
-</div>
-<ul class="checks">
-<li>Você abre o aplicativo do banco com medo do que vai ver</li>
-<li>Empurra a fatura do cartão para o mês seguinte</li>
-<li>Sente um nó no estômago quando o telefone toca</li>
-<li>Não sabe ao certo quanto deve nem a quem</li>
-<li>Já tentou se organizar, mas desistiu depois de poucas semanas</li>
-</ul>
-</div>
-</section>
-<section class="dark shift">
-<div class="wrap">
-<div class="eyebrow">A virada</div>
-<h2>Você não precisa de fórmula mágica. Precisa de um método e de um primeiro passo.</h2>
-<p>O livro leva você na ordem certa: olhar os números, organizar o orçamento, mapear e negociar as dívidas e, por fim, construir uma reserva e hábitos que sustentam a mudança.</p>
-</div>
-</section>
+
+<main>
 <section>
-<div class="wrap">
-<div class="head">
-<div class="eyebrow">O que você vai encontrar</div>
-<h2>15 capítulos diretos, com exercícios para fazer na hora</h2>
-<p>Sem teoria longa e sem promessas mágicas. Cada capítulo abre com o que você vai aprender e termina com uma prática para aplicar no mesmo dia.</p>
-</div>
-<div class="partlabel">Parte 1 · Encarar a situação</div>
-<div class="cards"><div class="card"><div class="n">01</div><h3>Onde você está de verdade</h3><p>Raio-x financeiro: quanto entra, quanto sai e quanto você deve.</p></div><div class="card"><div class="n">02</div><h3>Para onde o dinheiro vai</h3><p>Gastos invisíveis, o ciclo da dívida e a auditoria de 90 dias.</p></div><div class="card"><div class="n">03</div><h3>Sua relação com o dinheiro</h3><p>Emoções, crenças e a vergonha da dívida, sem julgamento.</p></div></div>
-<div class="partlabel">Parte 2 · Organizar o dia a dia</div>
-<div class="cards"><div class="card"><div class="n">04</div><h3>Um orçamento que cabe na vida real</h3><p>Percentuais de referência e tetos por categoria.</p></div><div class="card"><div class="n">05</div><h3>Controle simples: 15 minutos por semana</h3><p>Uma rotina curta e um calendário de vencimentos.</p></div><div class="card"><div class="n">06</div><h3>Cortar sem sofrer</h3><p>Contas fixas, mercado, delivery, transporte e tarifas.</p></div><div class="card"><div class="n">07</div><h3>Aumentar a renda com os pés no chão</h3><p>Renda extra realista e como fugir de promessas enganosas.</p></div></div>
-<div class="partlabel">Parte 3 · Sair das dívidas</div>
-<div class="cards"><div class="card"><div class="n">08</div><h3>O mapa das suas dívidas</h3><p>Liste, descubra o que está no seu nome e defina prioridades.</p></div><div class="card"><div class="n">09</div><h3>Estratégias para pagar</h3><p>Bola de neve, avalanche e o efeito cascata.</p></div><div class="card"><div class="n">10</div><h3>Negociar com credores</h3><p>Roteiro, frases prontas, conferência e como evitar golpes.</p></div><div class="card"><div class="n">11</div><h3>Cartão, cheque especial e outros créditos</h3><p>Quando o crédito ajuda e quando vira armadilha.</p></div></div>
-<div class="partlabel">Parte 4 · Construir estabilidade</div>
-<div class="cards"><div class="card"><div class="n">12</div><h3>Reserva de emergência</h3><p>Quanto guardar, onde guardar e como automatizar.</p></div><div class="card"><div class="n">13</div><h3>Compras por impulso</h3><p>Regra das 48 horas e o preço em horas de trabalho.</p></div><div class="card"><div class="n">14</div><h3>Metas, hábitos e primeiros passos para investir</h3><p>Conceitos básicos e sinais de promessa enganosa.</p></div><div class="card"><div class="n">15</div><h3>Plano de 30 dias</h3><p>Uma prática por dia, em quatro semanas.</p></div></div>
-<p style="margin-top:28px;color:var(--muted)">E ainda: <strong>kit de emergência financeira de uma página</strong> e <strong>9 fichas para imprimir e preencher</strong>: raio-x, orçamento, mapa de dívidas, controle semanal, cortes, roteiro de negociação, reserva, planner de 30 dias e metas.</p>
-</div>
+  <div class="wrap">
+    <h2>Você se reconhece?</h2>
+    <ul class="yes">
+      <li>Abre o aplicativo do banco com medo do saldo.</li>
+      <li>Empurra a fatura para o mês que vem e faz contas de cabeça de madrugada.</li>
+      <li>Sente que ganha razoavelmente bem e o dinheiro some.</li>
+      <li>Não sabe quanto deve no total nem por qual dívida começar.</li>
+    </ul>
+    <p>Se você disse sim a pelo menos um, o problema provavelmente não é você: é a falta de um método simples. Ninguém ensina isso na escola.</p>
+  </div>
 </section>
-<section class="dark">
-<div class="wrap">
-<div class="head light">
-<div class="eyebrow">Plano de 30 dias</div>
-<h2>Do diagnóstico à estabilidade, um passo por dia</h2>
-<p>De 15 a 40 minutos por dia. Se perder um dia, você continua do seguinte, sem recomeçar.</p>
-</div>
-<div class="weeks four">
-<div class="week"><div class="w">SEMANA 1</div><h3>Diagnóstico</h3><p>Raio-x financeiro, mapa das dívidas e auditoria dos gastos.</p></div>
-<div class="week"><div class="w">SEMANA 2</div><h3>Organização</h3><p>Orçamento, controle semanal, cortes e ideias de renda extra.</p></div>
-<div class="week"><div class="w">SEMANA 3</div><h3>Dívidas</h3><p>Método de pagamento, roteiro de negociação e primeiros acordos.</p></div>
-<div class="week"><div class="w">SEMANA 4</div><h3>Estabilidade</h3><p>Reserva, regra das 48 horas e metas de curto, médio e longo prazo.</p></div>
-</div>
-</div>
-</section>
-<section class="sand who">
-<div class="wrap two">
-<div>
-<h3>Este guia é para você se…</h3>
-<ul class="yes">
-<li>Quer sair das dívidas e entender o próprio dinheiro</li>
-<li>Prefere um passo a passo claro a conselhos genéricos</li>
-<li>Tem renda fixa ou variável e quer um orçamento que funcione</li>
-<li>Quer aprender a negociar com segurança e evitar golpes</li>
-</ul>
-</div>
-<div>
-<h3>Este guia não é para você se…</h3>
-<ul class="no">
-<li>Procura fórmulas de enriquecer rápido ou promessas de retorno garantido</li>
-<li>Precisa de consultoria jurídica, contábil ou de investimentos individual: o livro é educativo e não substitui um profissional</li>
-<li>Espera resultado sem praticar</li>
-</ul>
-</div>
-</div>
-</section>
-<section class="dark offer" id="comprar">
-<div class="wrap">
-<div class="box">
-<div class="eyebrow">Comece hoje</div>
-<h2>Do Vermelho ao Azul, o ebook completo</h2>
-<ul>
-<li>Ebook em PDF com 76 páginas e 15 capítulos</li>
-<li>Plano de 30 dias, dia a dia</li>
-<li>9 fichas para imprimir e preencher</li>
-<li>Kit de emergência financeira de uma página</li>
-<li>Acesso imediato após a confirmação do pagamento</li>
-</ul>
-<div class="price">R$ 27</div>
-<a class="btn cta-link" href="#comprar">Quero começar agora</a>
-<div class="seal"><strong>Garantia de 7 dias</strong><span>Se não gostar, você pede o reembolso.</span></div>
-<p class="secure">Pagamento único, em ambiente seguro. Acesso por e-mail logo após a confirmação.</p>
-</div>
-</div>
-</section>
+
 <section>
-<div class="wrap faq">
-<div class="head"><div class="eyebrow">Dúvidas frequentes</div><h2>Antes de comprar</h2></div>
-<details><summary>O livro vai limpar o meu nome?</summary><p>Não. Ninguém pode prometer isso. O livro ensina a mapear as dívidas, negociar com os credores pelos canais oficiais e conferir os acordos, que é o caminho para regularizar sua situação.</p></details>
-<details><summary>Serve se minha renda varia de mês para mês?</summary><p>Sim. O livro orienta usar a média, ou a menor renda dos últimos três meses, como base do orçamento e da reserva de emergência.</p></details>
-<details><summary>O livro recomenda investimentos?</summary><p>Não. Ele explica conceitos básicos e alerta para promessas enganosas, mas não faz recomendação de produtos. Antes de investir, estude e, se precisar, consulte um profissional certificado.</p></details>
-<details><summary>Preciso de planilha ou aplicativo?</summary><p>Não. As fichas são feitas para imprimir e preencher à mão. Se preferir, você pode copiar os modelos para uma planilha ou usar o aplicativo que já tem.</p></details>
-<details><summary>Quanto tempo por dia preciso dedicar?</summary><p>De 15 a 40 minutos por dia no plano de 30 dias. A revisão semanal leva 15 minutos.</p></details>
-<details><summary>Como recebo o ebook?</summary><p>Depois da confirmação do pagamento, você recebe o acesso por e-mail e já pode baixar o PDF. Funciona em celular, tablet e computador.</p></details>
-</div>
+  <div class="wrap">
+    <h2>Comece agora, de graça: o seu raio-x financeiro</h2>
+    <p>Antes de qualquer negociação, você precisa saber quanto entra, quanto sai e quanto deve. Faça isto hoje, com calma, em uma hora:</p>
+    <ol class="steps">
+      <li><b>Reúna os documentos dos últimos 3 meses.</b>Extratos, faturas do cartão, comprovantes de renda, contas fixas e contratos de dívida.</li>
+      <li><b>Liste o que entra.</b>Some o que você recebe líquido. Se a renda varia, use a média de 3 meses ou a menor delas.</li>
+      <li><b>Liste o que sai, em três grupos.</b>Gastos fixos, gastos variáveis e parcelas de dívidas.</li>
+      <li><b>Calcule o saldo.</b>Entradas menos saídas. Veja um exemplo ilustrativo:</li>
+    </ol>
+    <table aria-label="Exemplo ilustrativo de raio-x financeiro">
+      <thead><tr><th>Item</th><th>Valor (R$)</th></tr></thead>
+      <tbody>
+        <tr><td>Entradas (salário líquido e renda extra)</td><td>3.200</td></tr>
+        <tr><td>Gastos fixos</td><td>1.450</td></tr>
+        <tr><td>Gastos variáveis</td><td>1.100</td></tr>
+        <tr><td>Parcelas de dívidas</td><td>900</td></tr>
+        <tr class="tot"><td>Total de saídas</td><td>3.450</td></tr>
+        <tr class="tot neg"><td>Saldo do mês</td><td>-250</td></tr>
+      </tbody>
+    </table>
+    <p class="small">Números ilustrativos. Use os seus. Se o saldo está negativo, isso não é falha de caráter: é o sinal de que a conta não fecha e de que é hora de ajustar os três lados — cortar gastos, aumentar a renda e negociar dívidas.</p>
+
+    <div class="card" style="margin-top:22px">
+      <h3 style="font-size:21px;margin-bottom:8px">Antes de negociar, lembre de 4 coisas</h3>
+      <ul class="yes">
+        <li>Saiba <b>quanto você deve</b> (valor original, juros e multas).</li>
+        <li>Saiba <b>quanto pode pagar</b> sem comprometer o essencial.</li>
+        <li>Use <b>canais oficiais</b>: aplicativo, site ou central do próprio credor.</li>
+        <li>Peça a proposta <b>por escrito</b> e confira o valor total antes de pagar.</li>
+      </ul>
+    </div>
+    <div class="notice" style="margin-top:18px"><b>Cuidado com golpes.</b> Desconfie de quem oferece “limpar o seu nome” mediante pagamento antecipado, de boletos enviados por mensagens com urgência exagerada e de empréstimos que exigem depósito antes de liberar o dinheiro. Em caso de dúvida, não pague: entre por conta própria no aplicativo ou no site oficial do credor.</div>
+  </div>
 </section>
+
+<section>
+  <div class="wrap">
+    <h2>O guia completo: Do Vermelho ao Azul</h2>
+    <p>O que você viu acima é o começo. O guia continua com o método inteiro, em 15 capítulos, exercícios por escrito e <b>fichas para imprimir e preencher</b>.</p>
+    <div class="grid two" style="margin-top:20px">
+      <div class="part"><b>Parte 1 · Encarar a situação</b><span>Onde você está de verdade, para onde o dinheiro vai e sua relação com o dinheiro.</span></div>
+      <div class="part"><b>Parte 2 · Organizar o dia a dia</b><span>Orçamento que cabe na vida real, controle em 15 minutos por semana, cortes sem sofrer e renda extra com os pés no chão.</span></div>
+      <div class="part"><b>Parte 3 · Sair das dívidas</b><span>Mapa das dívidas, estratégias de pagamento, como negociar com credores e cuidados com cartão, cheque especial e outros créditos.</span></div>
+      <div class="part"><b>Parte 4 · Construir estabilidade</b><span>Reserva de emergência, compras por impulso, metas e primeiros passos para investir, e o plano de 30 dias.</span></div>
+    </div>
+    <div class="card" style="margin-top:22px">
+      <p style="margin:0"><b>Também vem:</b> frases prontas para negociar, kit de emergência financeira de uma página, indicação de onde buscar ajuda (Procon, Consumidor.gov.br, Defensoria Pública) e 9 fichas para imprimir: raio-x, orçamento mensal, mapa das dívidas, controle semanal, cortes, roteiro de negociação, reserva, planner de 30 dias e metas.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Um plano de 30 dias, em passos pequenos</h2>
+    <p>O guia traz um roteiro para aplicar no seu ritmo. Uma sugestão de ritmo, com cerca de 15 a 40 minutos por dia:</p>
+    <div class="grid two" style="margin-top:16px">
+      <div class="part"><b>Semana 1 · Diagnóstico</b><span>Reunir documentos, preencher o raio-x e descobrir o saldo real do mês.</span></div>
+      <div class="part"><b>Semana 2 · Organização</b><span>Montar um orçamento que cabe na vida real e achar os vazamentos.</span></div>
+      <div class="part"><b>Semana 3 · Dívidas</b><span>Mapear, priorizar e começar a primeira negociação por canal oficial.</span></div>
+      <div class="part"><b>Semana 4 · Estabilidade</b><span>Criar a primeira reserva e definir metas e hábitos para manter.</span></div>
+    </div>
+    <p class="small" style="margin-top:16px">Ritmo sugerido. Cada pessoa avança no seu tempo e os resultados variam.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="grid two">
+      <div>
+        <h2 style="font-size:24px">É para você se…</h2>
+        <ul class="yes">
+          <li>Sente que o dinheiro some e não sabe para onde vai.</li>
+          <li>Tem dívidas e não sabe por onde começar.</li>
+          <li>Quer um método simples, em passos pequenos.</li>
+          <li>Prefere um guia para ler e preencher no seu ritmo.</li>
+        </ul>
+      </div>
+      <div>
+        <h2 style="font-size:24px">Não é para você se…</h2>
+        <ul class="no">
+          <li>Procura fórmula mágica ou promessa de ficar rico rápido.</li>
+          <li>Espera que o guia negocie ou pague dívidas por você.</li>
+          <li>Precisa de consultoria jurídica ou contábil individual.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="oferta">
+  <div class="wrap">
+    <div class="cta-box">
+      <h2 style="margin-bottom:6px">Do Vermelho ao Azul</h2>
+      <p class="small" style="margin-bottom:6px">Guia prático em PDF · 76 páginas · fichas para imprimir</p>
+      <div class="price"><strong>R$ 27</strong><span class="small">pagamento único</span></div>
+      <p style="margin:14px 0 20px">Compra segura pela Kiwify, com acesso imediato ao material e <b>garantia de 7 dias</b>.</p>
+      <a class="btn dark cta-link" href="https://pay.kiwify.com.br/6LLVey4" rel="noopener" data-cta>Quero o Do Vermelho ao Azul</a>
+      <p class="small" style="margin-top:14px">Você recebe o acesso por e-mail após a confirmação do pagamento.</p>
+    </div>
+    <p class="small" style="margin-top:20px"><b>Aviso:</b> este material é educativo e não substitui consultoria financeira, jurídica ou contábil individual. Ele não promete resultados, que variam de pessoa para pessoa, e não faz recomendação de investimentos. Os valores dos exemplos são ilustrativos.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>O guia limpa o meu nome?</summary><p>Não. Ninguém pode garantir isso. O guia ensina como organizar o orçamento, priorizar e negociar as dívidas com segurança. A retirada do nome depende do acordo que você fechar com o credor e do cumprimento do pagamento.</p></details>
+    <details><summary>Em que formato eu recebo?</summary><p>Em PDF, na área de membros da Kiwify. Você pode ler no celular, no computador ou imprimir as fichas.</p></details>
+    <details><summary>Quanto tempo leva para aplicar?</summary><p>O guia traz um plano de 30 dias. Você pode ler um capítulo por vez e fazer os exercícios no seu ritmo.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem garantia de 7 dias a partir da compra. Para pedir o reembolso, use o e-mail da compra ou escreva para <a href="mailto:SEU_EMAIL">SEU_EMAIL</a> dentro desse prazo. O pedido também pode ser feito direto pela Kiwify.</p></details>
+    <details><summary>Serve se eu ainda não tenho dívidas?</summary><p>Serve. As partes 1, 2 e 4 ajudam a organizar o orçamento, criar reserva de emergência e evitar que as dívidas apareçam.</p></details>
+  </div>
+</section>
+</main>
+
 <footer>
-<div class="wrap">
-<div class="brand">BIBLIOTECA DIGITAL</div>
-<p>Material educativo. Não substitui consultoria financeira, jurídica ou contábil e não faz recomendação de investimentos. Resultados variam de pessoa para pessoa. Os valores dos exemplos são ilustrativos.</p>
-</div>
+  <div class="wrap">
+    <p><b>Do Vermelho ao Azul</b> · Material educativo. Não substitui consultoria financeira, jurídica ou contábil.</p>
+    <p>Contato: <a href="mailto:SEU_EMAIL">SEU_EMAIL</a> · <a href="privacidade.html">Política de privacidade</a></p>
+    <p>A compra é processada pela Kiwify, em ambiente seguro.</p>
+  </div>
 </footer>
-<div class="sticky" id="sticky"><div><strong>R$ 27</strong><span>Garantia de 7 dias</span></div><a class="btn cta-link" href="#comprar" tabindex="-1">Quero começar</a></div>
+
+<div class="sticky"><a class="btn" href="#oferta">Quero o guia · R$ 27</a></div>
 <script>
-var CHECKOUTS = {
-  kiwify: "https://pay.kiwify.com.br/6LLVey4",
-  hotmart: "https://pay.hotmart.com/E108611210H?off=qjwevi4x&checkoutMode=10"
-};
-var DEFAULT_CHECKOUT = "kiwify";
-var wanted = "";
-try { wanted = (new URLSearchParams(location.search).get("c") || "").toLowerCase(); } catch (e) {}
-var CHECKOUT_URL = CHECKOUTS[wanted] || CHECKOUTS[DEFAULT_CHECKOUT];
-if (CHECKOUT_URL) {
-document.querySelectorAll(".cta-link").forEach(function (a) { a.href = CHECKOUT_URL; });
-}
-(function () {
-var bar = document.getElementById("sticky");
-var offer = document.getElementById("comprar");
-if (!bar || !offer || !("IntersectionObserver" in window)) return;
-var link = bar.querySelector("a");
-var seen = {offer: false};
-function update() {
-var show = !seen.offer;
-bar.classList.toggle("show", show);
-bar.setAttribute("aria-hidden", show ? "false" : "true");
-link.tabIndex = show ? 0 : -1;
-}
-update();
-new IntersectionObserver(function (e) { seen.offer = e[0].isIntersecting; update(); }).observe(offer);
+/* Checkout: padrão Kiwify. Use ?c=hotmart na URL para o checkout da Hotmart. */
+(function(){
+  var CHECKOUTS={kiwify:"https://pay.kiwify.com.br/6LLVey4",hotmart:"https://pay.hotmart.com/E108611210H?off=qjwevi4x&checkoutMode=10"};
+  var wanted=(new URLSearchParams(location.search).get("c")||"").toLowerCase();
+  var url=CHECKOUTS[wanted]||CHECKOUTS.kiwify;
+  document.querySelectorAll(".cta-link").forEach(function(a){
+    a.setAttribute("href",url);
+    a.addEventListener("click",function(){ if(window.fbq){fbq("trackCustom","CliqueCTA");} });
+  });
 })();
 </script>
 </body>
