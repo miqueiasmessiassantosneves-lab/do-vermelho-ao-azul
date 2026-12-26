@@ -298,6 +298,10 @@ fbq('init','1470149008665781');fbq('track','PageView');
   var CHECKOUTS={kiwify:"https://pay.kiwify.com.br/6LLVey4",hotmart:"https://pay.hotmart.com/E108611210H?off=qjwevi4x&checkoutMode=10"};
   var wanted=(new URLSearchParams(location.search).get("c")||"").toLowerCase();
   var url=CHECKOUTS[wanted]||CHECKOUTS.kiwify;
+  /* repassa o código do clique do Google Ads para o checkout */
+  var dest=new URL(url), here=new URLSearchParams(location.search);
+  ["gclid","gbraid","wbraid"].forEach(function(k){var v=here.get(k); if(v) dest.searchParams.set(k,v);});
+  url=dest.toString();
   document.querySelectorAll(".cta-link").forEach(function(a){
     a.setAttribute("href",url);
     a.addEventListener("click",function(){ if(window.fbq){fbq("trackCustom","CliqueCTA");} });
